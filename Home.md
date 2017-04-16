@@ -1,6 +1,8 @@
 # Welcome to the Real-Time-Project-Team17 wiki!
 ## Hardware Device Design
 
+### HC-SR04
+
 In this assignment we used a ultrasonic distance sensors and its called HC-SR04, which has the main technical parameters:
 
 Module main technical parameters:
@@ -20,6 +22,8 @@ Module main technical parameters:
 
 8.Echo signal : output TTL PWL signal
 
+![my](https://scontent.flcy1-1.fna.fbcdn.net/v/t1.0-9/17990866_446415419042154_275353289929159180_n.jpg?oh=2ca3c29cd1e476a9297ea6a08c3aa574&oe=597E9884)
+
 Mode of connection:
 1.VCC
 2.trig(T)
@@ -30,9 +34,15 @@ In a normal ultrasonic distance sensors,the sound is composed of oscillating wav
 
 The ultrasonic sensor consists of one or more ultrasonic transmitters (essentially a loudspeaker), a receiver and a control circuit. The transmitter emits high frequency ultrasound and ejects any nearby solid objects. Some of the ultrasonic noise is reflected and detected by the receiver on the sensor. The return signal is then processed by the control circuit to calculate the time difference between the transmitted and received signals. Finally, we can use come math to calculate the distance between the sensor and the reflective object. 
 
+![my](https://scontent.flcy1-1.fna.fbcdn.net/v/t1.0-9/17884093_446419905708372_3572735868597878373_n.jpg?oh=01bab35656c336074e27c7b538c59bd2&oe=594DA51E)
+
 In HC-SR04, there are only one ultrasonic transmitter and one receiver, and the circuit of the HC-SR04 as is shown below:
 
 ![my](https://scontent.flcy1-1.fna.fbcdn.net/v/t31.0-8/17991286_446410359042660_6579415606591526153_o.jpg?oh=42acd3a1fe4d8e30b1ebf4241d6af431&oe=598B55AC)
+
+When we build and connect the device with raspberry pi, the sensor output signal (ECHO) is rated at 5V but the GPIO pin on the Raspberry is rated at 3.3V, which means when we sending a 5V signal into the GPIO pins the Raspberry Pi board may be damaged, so we need to use a voltage divider circuit to fix this problem. In this circuit, we need to use a small resistor circuit consisting of two resistors to reduce the sensor output voltage to 3.3v to allow Raspberry Pi to handle something. there are must 
+
+The sensor output signal (ECHO) on the HC-SR04 is rated at 5V. However, the input pin on the Raspberry Pi GPIO is rated at 3.3V. Sending a 5V signal into that unprotected 3.3V input port could damage your GPIO pins, which is something we want to avoid! We’ll need to use a small voltage divider circuit, consisting of two resistors, to lower the sensor output voltage to something our Raspberry Pi can handle.
 
 In this circuit, 
 
