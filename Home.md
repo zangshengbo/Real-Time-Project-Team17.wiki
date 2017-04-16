@@ -26,7 +26,7 @@ Mode of connection:
 3.echo(R)
 4.GND
 
-In a normal ultrasonic distance sensors,
+In a normal ultrasonic distance sensors,The sound is composed of oscillating waves passing through a medium (eg, air), defined by the proximity of these steps, defined as frequency. Only a few sound waves (audio range) can be heard, and a very low sound defined As a "sound" range is defined as a "infrasound" with a high frequency sound called "ultrasonic". Ultrasonic sensors are designed to use radar-based ultrasonic reflections to sense object proximity or distance ranges to calculate the time required to reflect A sensor and a solid object. Ultrasonic is mainly used for human ear stealth, best accurate in the short distance.
 
 ![](https://drive.google.com/file/d/0B65-DgXqlYfNSHVodWxPQ3VOc00/view?usp=sharing)
 
