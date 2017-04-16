@@ -40,9 +40,11 @@ In HC-SR04, there are only one ultrasonic transmitter and one receiver, and the 
 
 ![my](https://scontent.flcy1-1.fna.fbcdn.net/v/t31.0-8/17991286_446410359042660_6579415606591526153_o.jpg?oh=42acd3a1fe4d8e30b1ebf4241d6af431&oe=598B55AC)
 
-When we build and connect the device with raspberry pi, the sensor output signal (ECHO) is rated at 5V but the GPIO pin on the Raspberry is rated at 3.3V, which means when we sending a 5V signal into the GPIO pins the Raspberry Pi board may be damaged, so we need to use a voltage divider circuit to fix this problem. In this circuit, we need to use a small resistor circuit consisting of two resistors to reduce the sensor output voltage to 3.3v to allow Raspberry Pi to handle something. there are must 
+When we build and connect the device with raspberry pi, the sensor output signal (ECHO) is rated at 5V but the GPIO pin on the Raspberry is rated at 3.3V, which means when we sending a 5V signal into the GPIO pins the Raspberry Pi board may be damaged, so we need to use a voltage divider circuit to fix this problem. In this circuit, we need to use resistor circuit consisting of two resistors to reduce the sensor output voltage to 3.3v to allow Raspberry Pi to running. 
 
-The sensor output signal (ECHO) on the HC-SR04 is rated at 5V. However, the input pin on the Raspberry Pi GPIO is rated at 3.3V. Sending a 5V signal into that unprotected 3.3V input port could damage your GPIO pins, which is something we want to avoid! We’ll need to use a small voltage divider circuit, consisting of two resistors, to lower the sensor output voltage to something our Raspberry Pi can handle.
+there are must 
+
+
 
 In this circuit, 
 
