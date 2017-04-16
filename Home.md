@@ -26,13 +26,15 @@ Mode of connection:
 3.echo(R)
 4.GND
 
-In a normal ultrasonic distance sensors,The sound is composed of oscillating waves passing through a medium (eg, air), defined by the proximity of these steps, defined as frequency. Only a few sound waves (audio range) can be heard, and a very low sound defined As a "sound" range is defined as a "infrasound" with a high frequency sound called "ultrasonic". Ultrasonic sensors are designed to use radar-based ultrasonic reflections to sense object proximity or distance ranges to calculate the time required to reflect A sensor and a solid object. Ultrasonic is mainly used for human ear stealth, best accurate in the short distance.
+In a normal ultrasonic distance sensors,the sound is composed of oscillating waves passing through a medium (eg, air), defined by the proximity of these steps, defined as frequency. Only a few sound waves (audio range) can be heard, and a very low sound defined As a "sound" range is defined as a "infrasound" with a high frequency sound called "ultrasonic". Ultrasonic sensors are designed to use radar-based ultrasonic reflections to sense object proximity or distance ranges to calculate the time required to reflect A sensor and a solid object. Ultrasonic is mainly used for human ear stealth, best accurate in the short distance.
 
-The circuit of the HC-SR04 as is shown below:
+The ultrasonic sensor consists of one or more ultrasonic transmitters (essentially a loudspeaker), a receiver and a control circuit. The transmitter emits high frequency ultrasound and ejects any nearby solid objects. Some of the ultrasonic noise is reflected and detected by the receiver on the sensor. The return signal is then processed by the control circuit to calculate the time difference between the transmitted and received signals. Finally, we can use come math to calculate the distance between the sensor and the reflective object. 
+
+In HC-SR04, there are only one ultrasonic transmitter and one receiver, and the circuit of the HC-SR04 as is shown below:
 
 ![my](https://scontent.flcy1-1.fna.fbcdn.net/v/t31.0-8/17991286_446410359042660_6579415606591526153_o.jpg?oh=42acd3a1fe4d8e30b1ebf4241d6af431&oe=598B55AC)
 
-
+In this circuit, 
 
 
 
