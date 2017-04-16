@@ -32,15 +32,21 @@ Mode of connection:
 
 In a normal ultrasonic distance sensors,the sound is composed of oscillating waves passing through a medium (eg, air), defined by the proximity of these steps, defined as frequency. Only a few sound waves (audio range) can be heard, and a very low sound defined As a "sound" range is defined as a "infrasound" with a high frequency sound called "ultrasonic". Ultrasonic sensors are designed to use radar-based ultrasonic reflections to sense object proximity or distance ranges to calculate the time required to reflect A sensor and a solid object. Ultrasonic is mainly used for human ear stealth, best accurate in the short distance.
 
-The ultrasonic sensor consists of one or more ultrasonic transmitters (essentially a loudspeaker), a receiver and a control circuit. The transmitter emits high frequency ultrasound and ejects any nearby solid objects. Some of the ultrasonic noise is reflected and detected by the receiver on the sensor. The return signal is then processed by the control circuit to calculate the time difference between the transmitted and received signals. Finally, we can use come math to calculate the distance between the sensor and the reflective object. 
-
 ![my](https://scontent.flcy1-1.fna.fbcdn.net/v/t1.0-9/17884093_446419905708372_3572735868597878373_n.jpg?oh=01bab35656c336074e27c7b538c59bd2&oe=594DA51E)
 
+The ultrasonic sensor consists of one or more ultrasonic transmitters (essentially a loudspeaker), a receiver and a control circuit. The transmitter emits high frequency ultrasound and ejects any nearby solid objects. Some of the ultrasonic noise is reflected and detected by the receiver on the sensor. The return signal is then processed by the control circuit to calculate the time difference between the transmitted and received signals. Finally, we can use come math to calculate the distance between the sensor and the reflective object. 
 In HC-SR04, there are only one ultrasonic transmitter and one receiver, and the circuit of the HC-SR04 as is shown below:
 
 ![my](https://scontent.flcy1-1.fna.fbcdn.net/v/t31.0-8/17991286_446410359042660_6579415606591526153_o.jpg?oh=42acd3a1fe4d8e30b1ebf4241d6af431&oe=598B55AC)
 
-When we build and connect the device with raspberry pi, the sensor output signal (ECHO) is rated at 5V but the GPIO pin on the Raspberry is rated at 3.3V, which means when we sending a 5V signal into the GPIO pins the Raspberry Pi board may be damaged, so we need to use a voltage divider circuit to fix this problem. In this circuit, we need to use resistor circuit consisting of two resistors to reduce the sensor output voltage to 3.3v to allow Raspberry Pi to running. 
+When we build circuit and connect the device with raspberry pi, the sensor output signal (ECHO) is rated at 5V but the GPIO pin on the Raspberry is rated at 3.3V, which means when we sending a 5V signal into the GPIO pins the Raspberry Pi board may be damaged, so we need to use a voltage divider circuit to fix this problem. In this circuit, we need to use resistor circuit consisting of two resistors to reduce the sensor output voltage to 3.3v to allow Raspberry Pi to running. 
+The voltage divider circuit consists of two resistors (R1 and R2) connected in series to the input voltage (Vin) and need to be reduced to our output voltage (Vout). Vin is the ECHO and it need to be reduced from 5V to 3.3V as the Vout.
+So that we could do the math calculate:
+
+![my](https://scontent-lht6-1.xx.fbcdn.net/v/t1.0-9/17990705_446497825700580_3697498295315761784_n.jpg?oh=052e91cc6fff0b4c7e4ded3fe44c9d5d&oe=599A6982)
+Our input voltage (5V) and our required output voltage (3.3V), we can use a combination of resistors to achieve the reduction. We have 10kΩ, 1kΩ and 220Ω resistors. When we use the 220Ω as the R1, the R2 = 427Ω, and when we use the 1kΩ resistor as the R1, the R2 = 1941Ω. So, we choose the 1kΩ as the R1 due to the less error.
+The calculate when R1 is 1kΩ as shows following:
+![my](https://scontent-lht6-1.xx.fbcdn.net/v/t1.0-9/17991807_446497829033913_5842703353881360604_n.jpg?oh=84965e61f011c9a121fb6148bc675ab4&oe=59908C91)
 
 there are must 
 
