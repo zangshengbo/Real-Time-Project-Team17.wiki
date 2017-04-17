@@ -55,7 +55,7 @@ Then, we create the circuit as we designed.
 图片：：：
 
 
-###Timing diagram
+### Timing diagram
 The Timing diagram is shown below that you just need to supply one 10 uS pulse or above to trigger the signal, inside the module, it will send 8 pro 40kHz round electric level with testing the returning wave. Once tested that there is returning wave signal, then it will output echo signal. The pulse width of the echo signal is in direct proportion to the testing distance. Therefore, the distance can be caculated according the duration from the sending signal to receiving signal.
 
 ![timing](https://scontent-lht6-1.xx.fbcdn.net/v/t31.0-8/17991399_446511045699258_5635954630163877353_o.jpg?oh=4698908d092a3fc68c0919a7c4e93d39&oe=59920523)
