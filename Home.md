@@ -52,7 +52,7 @@ The calculate when R1 is 1kΩ as shows following:
 Then, we create the circuit as we designed.
 ![connect](https://scontent.flcy1-1.fna.fbcdn.net/v/t31.0-8/17917422_446410355709327_3178558124572420_o.jpg?oh=dd703462ab18cf81273cbe2433293dff&oe=597DB8CE)
 
-图片：：：
+图片：：电阻连线：
 
 
 ### Timing diagram
@@ -64,10 +64,14 @@ In this circuit, we also need a LED to be the alarm, so that we connect the posi
 
 So our circuit will be like this following:
 
-图片：
+图片：整体：
 
 ##Application
 
-![garage]
+When we finish this ultrasonic distance sensors device, it could be used in many places to helping people. 
+For example, the reason driving me to do this device is that the car's reversing radar is not easy to use when I parking my car into my own private garage.
+Although the reversing radar can beep beep beep according to the distance, but it is difficult to define a suitable location. It is important to stop your car in a suitable location in your garage, because ordinary private garages are usually not very large, you can not use the car trunk when the car parked is too close to the back of the wall, and the garage door can not be closed normally when the car park too far from the wall.
+So, we could use this device to define the best distance from the car to the wall. Every time when your car driving  at the best position in the garage, the LED will turn on in the front of the car to alarm you the distance to wall and the position is perfect.  
+![garage](https://scontent-lht6-1.xx.fbcdn.net/v/t31.0-8/17917389_446514922365537_7538161163458152614_o.jpg?oh=4e978677837816536e0db0bb2af96082&oe=59809BF6)
 
 
