@@ -44,19 +44,29 @@ The voltage divider circuit consists of two resistors (R1 and R2) connected in s
 So that we could do the math calculate:
 
 ![my](https://scontent-lht6-1.xx.fbcdn.net/v/t1.0-9/17990705_446497825700580_3697498295315761784_n.jpg?oh=052e91cc6fff0b4c7e4ded3fe44c9d5d&oe=599A6982)
+
 Our input voltage (5V) and our required output voltage (3.3V), we can use a combination of resistors to achieve the reduction. We have 10kΩ, 1kΩ and 220Ω resistors. When we use the 220Ω as the R1, the R2 = 427Ω, and when we use the 1kΩ resistor as the R1, the R2 = 1941Ω. So, we choose the 1kΩ as the R1 due to the less error.
 The calculate when R1 is 1kΩ as shows following:
 ![my](https://scontent-lht6-1.xx.fbcdn.net/v/t1.0-9/17991807_446497829033913_5842703353881360604_n.jpg?oh=84965e61f011c9a121fb6148bc675ab4&oe=59908C91)
 
-there are must 
-
-
-
-In this circuit, 
-
-
-
+Then, we create the circuit as we designed.
 ![connect](https://scontent.flcy1-1.fna.fbcdn.net/v/t31.0-8/17917422_446410355709327_3178558124572420_o.jpg?oh=dd703462ab18cf81273cbe2433293dff&oe=597DB8CE)
+
+图片：：：
+
+
+###Timing diagram
+The Timing diagram is shown below that you just need to supply one 10 uS pulse or above to trigger the signal, inside the module, it will send 8 pro 40kHz round electric level with testing the returning wave. Once tested that there is returning wave signal, then it will output echo signal. The pulse width of the echo signal is in direct proportion to the testing distance. Therefore, the distance can be caculated according the duration from the sending signal to receiving signal.
+
+![timing](https://scontent-lht6-1.xx.fbcdn.net/v/t31.0-8/17991399_446511045699258_5635954630163877353_o.jpg?oh=4698908d092a3fc68c0919a7c4e93d39&oe=59920523)
+
+In this circuit, we also need a LED to be the alarm, so that we connect the positive of LED to one GPIO pin and the negative of the LED connect to the ground pin.
+
+So our circuit will be like this following:
+
+图片：
+
+
 
 
 
